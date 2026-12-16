@@ -5,6 +5,7 @@
 [전체 분석 자료 ZIP 다운로드](https://github.com/Chlorophyte1204/mgame-quarterly-analysis/raw/refs/heads/main/mgame-quarterly-analysis.zip)
 
 2023~2025년 엠게임의 12개 분기 연결 실적을 비교했습니다. 2026년 자료는 2분기 매출 감소가 반복되는지 확인하는 데만 사용했습니다.
+
 전반적인 데이터 분석과 발표 슬라이드 제작에는 AI를 활용하였습니다.
 
 ## 매출 감소가 가장 작았던 2024년에도 영업이익은 33억 원 줄었습니다
